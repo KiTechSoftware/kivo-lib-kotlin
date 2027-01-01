@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.2.21"
+    kotlin("jvm") version "2.5.0"
     `java-library`
     `maven-publish`
     signing
@@ -11,9 +11,9 @@ version = "0.1.0"
 repositories { mavenCentral() }
 
 dependencies {
-    api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
-    implementation("com.google.re2j:re2j:1.7")
-    implementation("com.networknt:json-schema-validator:1.5.9")
+    api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
+    implementation("com.google.re2j:re2j:1.9")
+    implementation("com.networknt:json-schema-validator:3.0.9")
     testImplementation(kotlin("test-junit5"))
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
